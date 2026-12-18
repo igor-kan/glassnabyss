@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "A first-time founder's zero-to-one journal"
+description: "A transparent, day-by-day journal of a first-time founder's journey from zero to one: honest reflections, practical lessons, and behind-the-scenes insights, one step, one stumble, one small win at a t"
+author: "Igor Kan"
+date: "2025-08-07"
+categories: ["Glass & Abyss"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Glass & Abyss** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://glassnabyss.substack.com).
+:::
+
+## About Glass & Abyss
+
+A transparent, day-by-day journal of a first-time founder's journey from zero to one: honest reflections, practical lessons, and behind-the-scenes insights, one step, one stumble, one small win at a time.
+
+## Planned themes
+
+- Founder journal
+- Zero-to-one
+- Practical lessons
+- Behind the scenes
+- Startup operations
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-07

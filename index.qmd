@@ -1,0 +1,35 @@
+---
+title: "Glass & Abyss"
+subtitle: "A first-time founder's zero-to-one journal"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Glass & Abyss
+### A first-time founder's zero-to-one journal
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Glass & Abyss](https://glassnabyss.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+A transparent, day-by-day journal of a first-time founder's journey from zero to one: honest reflections, practical lessons, and behind-the-scenes insights, one step, one stumble, one small win at a time.
+
+## What you will find
+
+- Founder journal
+- Zero-to-one
+- Practical lessons
+- Behind the scenes
+- Startup operations
